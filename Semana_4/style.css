@@ -1,0 +1,86 @@
+/* Estilos personalizados TecniElectro*/
+:root {
+    --color-primario: #0d3b66;
+    --color-secundario: #1d6fa5;
+    --color-acento: #f4a261;
+    --color-fondo: #f4f7fa;
+    --color-texto: #222831;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Encabezado y pie de página */
+.encabezado-tecnielectro {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: #ffffff;
+    padding: 2.2rem 1rem;
+    border-bottom: 4px solid var(--color-acento);
+}
+
+footer {
+    background-color: var(--color-primario);
+    color: #ffffff;
+}
+
+/* Secciones y tarjetas */
+.seccion-bloque {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e6ecf2;
+}
+
+.tarjeta-servicio {
+    border: 1px solid #dce5ee;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(13, 59, 102, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(13, 59, 102, 0.14);
+}
+
+.panel-aside {
+    background-color: #fff8ee;
+    border-left: 5px solid var(--color-acento);
+    border-radius: 8px;
+}
+
+.video-contenedor {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.video-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Media query para pantallas pequeñas (celulares) */
+@media (max-width: 576px) {
+    .encabezado-tecnielectro {
+        padding: 1.4rem 0.75rem;
+    }
+
+    .encabezado-tecnielectro h1 {
+        font-size: 1.75rem;
+    }
+
+    .seccion-bloque {
+        padding: 1rem !important;
+        margin: 0.75rem 0 !important;
+    }
+}
